@@ -37,8 +37,6 @@ def three_most_common_items(frequency_table : dict[str, int]) -> list[tuple[str,
             continue
     return [(max_1, max_1_count), (max_2, max_2_count), (max_3, max_3_count)]
         
-
-
 def three_least_common_items(frequency_table: dict[str, int]) -> list[tuple[str, int]]:
     common_items = three_most_common_items(frequency_table)
     min_1, min_1_count = common_items[0]
@@ -79,5 +77,4 @@ if __name__ == "__main__":
 
     # Task 2
     print(three_least_common_items(frequency_table_ids))
-    
 
